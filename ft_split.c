@@ -22,6 +22,8 @@ char	**ft_split(char const *s, char c)
 	size_t	i;
 	size_t	j;
 
+	if (!s)
+		return (NULL);
 	total_words = check_all_words(s, c);
 	split_array = (char **) malloc ((total_words + 1) * sizeof(char *));
 	if (split_array == NULL)
@@ -96,3 +98,19 @@ static void	free_all(char	**split_array, size_t j)
 	}
 	free(split_array);
 }
+
+// int	main(int ac, char **av)
+// {
+// 	char	**splited;
+// 	int		i;
+
+// 	i = 0;
+// 	if (ac < 2 || ac > 2)
+// 		return(0);
+// 	splited = ft_split(av[1], ' ');
+// 	while (splited[i])
+// 	{
+// 		ft_printf("%s\n", splited[i]);
+// 		i++;
+// 	}
+// }
