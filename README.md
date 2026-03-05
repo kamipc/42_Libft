@@ -1,6 +1,17 @@
+*This project has been created as part of the 42 curriculum by cpinho-c.*
+
 # Project Libft
 
 ## Module 0 of 42 Common Core
+
+### **Attention:**
+The main project has now been moved to the branch **ORIG_PROJECT**.
+this library is used in future projects and as such has been update to include new functions necessary for said projects.
+Updated functions include:
+- the main version of GNL or get_next_line project.
+- a modified version of the ft_printf project in which it was changed to more resemble an fprintf function.
+- ft_atol
+- ft_atoll
 
 ### Mandatory objective: 
 Achievement
@@ -45,29 +56,7 @@ The following ones have to behave exactly as their known counterpart:
 - `ft_putstr_fd`
 - `ft_putendl_fd`
 - `ft_putnbr_fd`
-
-### Bonus Objective
-
-Implement functions to handle linked lists. The list will have the following structure, which should be added to the .h file:
-
-```c
-typedef struct s_list {
-    void *content;
-    struct s_list *next;
-} t_list;
-```
-The functions to implement are:
-
-- `ft_lstnew`
-- `ft_lstadd_front`
-- `ft_lstsize`
-- `ft_lstlast`
-- `ft_lstadd_back`
-- `ft_lstdelone`
-- `ft_lstclear`
-- `ft_lstiter`
-- `ft_lstmap`
-
+  
 ### Final Grade
 
 ![image](https://github.com/user-attachments/assets/e98b8811-1ffd-4919-8c29-5b8975f7edd2)
